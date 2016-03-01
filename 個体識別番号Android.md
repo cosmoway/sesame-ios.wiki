@@ -4,6 +4,7 @@
 2. MACアドレス
 3. ANDROID_ID
 4. UUID
+
 ---
 ## 1. デバイスID（IMEI/MEID/ESN） 有力候補
 # 特徴
